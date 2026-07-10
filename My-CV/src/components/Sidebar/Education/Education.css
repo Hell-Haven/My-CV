@@ -1,0 +1,38 @@
+/* src/components/Sidebar/Education.css */
+.education-section {
+  padding: 12px;
+  color: white;
+  text-align: left; /* Căn trái toàn bộ nội dung trong phần này */
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  text-align: left; /* Đảm bảo tiêu đề cũng căn trái */
+}
+
+.title-bg {
+  background-color: #4b5548;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.line {
+  flex-grow: 1;
+  height: 1px;
+  background-color: #ffffff44;
+}
+
+/* Các class con không cần thêm text-align vì đã kế thừa từ cha */
+.education-item p { 
+    padding: 0 5px;
+    margin: 5px 0; 
+}
+.font-bold { font-weight: bold; }
+.year { opacity: 0.8; font-size: 0.9rem; }
+.school { font-weight: 600; }
+.note { font-size: 0.85rem; font-style: italic; opacity: 0.9; }

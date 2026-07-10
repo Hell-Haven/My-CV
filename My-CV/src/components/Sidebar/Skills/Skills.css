@@ -1,0 +1,43 @@
+.skills-section {
+  padding: 12px;
+  color: white;
+  text-align: left;
+}
+
+/* Phần header tận dụng class giống Education để đồng bộ */
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  text-align: left; /* Đảm bảo tiêu đề cũng căn trái */
+}
+
+.title-bg {
+  background-color: #4b5548;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.line {
+  flex-grow: 1;
+  height: 1px;
+  background-color: #ffffff44;
+}
+
+/* Danh sách kỹ năng */
+.skills-list {
+  list-style: none; /* Bỏ dấu chấm tròn mặc định */
+  padding: 0;
+  margin: 0;
+}
+
+.skills-list li {
+  margin: 5px 0;
+  padding: 0 5px;
+  margin-bottom: 10px;
+  font-size: 1rem;
+  opacity: 0.9;
+}

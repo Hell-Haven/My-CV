@@ -1,0 +1,12 @@
+.footer-container {
+  text-align: center;
+  padding: 2rem;
+  background-color: #f8f9fa;
+  margin-top: 3rem;
+  border-top: 1px solid #eee;
+}
+.social-links a {
+  color: #007bff;
+  text-decoration: none;
+  margin: 0 10px;
+}

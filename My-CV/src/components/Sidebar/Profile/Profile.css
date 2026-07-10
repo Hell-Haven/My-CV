@@ -1,0 +1,34 @@
+/* src/components/Sidebar/Profile/Profile.css */
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;         /* Chiếm hết chiều ngang */
+  padding: 20px 0;     /* Padding trên dưới */
+  background-color: #515c51; /* Màu nền xanh xám */
+  color: white;
+  margin-bottom: 0;    /* Loại bỏ khoảng cách thừa */
+}
+
+.avatar-img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%; /* Làm tròn ảnh */
+  object-fit: cover; /* Đảm bảo ảnh không bị méo */
+  border: 8px solid #ffffff52; /* Viền trắng bao quanh ảnh */
+  margin-bottom: 10px;
+}
+
+.profile h2 {
+  color: white;
+  margin: 6px 0 5px;
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.profile p {
+  margin: 0;
+  font-size: 1.3rem;
+  opacity: 0.9;
+}

@@ -1,0 +1,20 @@
+.cv-container {
+  display: flex;
+  max-width: 1000px;
+  margin: 20px auto;
+  min-height: 90vh;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.sidebar {
+  width: 35%;
+  background-color: #353a36; /* Màu nâu mẫu */
+  color: white;
+  padding: 0px;
+}
+
+.main-content {
+  width: 65%;
+  padding: 40px;
+  background-color: white;
+}
